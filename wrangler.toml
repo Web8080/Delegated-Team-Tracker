@@ -1,0 +1,7 @@
+# Author: Victor Ibhafidon
+# Date: 26 Dec 2026
+# Purpose: Cloudflare Pages configuration for the live demo.
+# Connections: dist/ build output.
+name = "delegated-team-tracker"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
