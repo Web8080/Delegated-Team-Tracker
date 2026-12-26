@@ -1,5 +1,7 @@
 # Delegated
 
+**Live demo:** https://delegated-team-tracker.pages.dev
+
 <img src="public/logo.svg" width="72" alt="Delegated logo" />
 
 **Track everything you delegate. Nothing falls through the cracks.**
