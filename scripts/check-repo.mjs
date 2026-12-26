@@ -5,11 +5,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 
 const DOCS = [
-  '01-product-definition', '02-business-case', '03-scope', '04-users-and-workflows',
-  '05-functional-requirements', '06-ux-and-ui', '07-data-model', '08-system-design',
-  '09-integrations', '10-ai-and-ml-strategy', '11-security-privacy-compliance',
-  '12-non-functional-requirements', '13-analytics-and-measurement', '14-delivery-plan',
-  '15-testing-and-acceptance', '16-launch-and-operations', '17-appendices',
+  '01-product-definition', '02-users-and-workflows', '03-functional-requirements', '04-ux-and-ui', '05-data-model', '06-system-design', '07-security-privacy-compliance', '08-testing-and-acceptance', '09-launch-and-operations',
 ];
 
 const failures = [];

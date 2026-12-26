@@ -22,22 +22,14 @@ the whole tracker as JSON, or reset to the demo.
 ## Documents
 
 1. [Product definition](docs/01-product-definition.md)
-2. [Business case](docs/02-business-case.md)
-3. [Scope](docs/03-scope.md)
-4. [Users and workflows](docs/04-users-and-workflows.md)
-5. [Functional requirements](docs/05-functional-requirements.md)
-6. [UX and UI](docs/06-ux-and-ui.md)
-7. [Data model](docs/07-data-model.md)
-8. [System design](docs/08-system-design.md)
-9. [Integrations](docs/09-integrations.md)
-10. [AI and ML strategy](docs/10-ai-and-ml-strategy.md)
-11. [Security, privacy and compliance](docs/11-security-privacy-compliance.md)
-12. [Non-functional requirements](docs/12-non-functional-requirements.md)
-13. [Analytics and measurement](docs/13-analytics-and-measurement.md)
-14. [Delivery plan](docs/14-delivery-plan.md)
-15. [Testing and acceptance](docs/15-testing-and-acceptance.md)
-16. [Launch and operations](docs/16-launch-and-operations.md)
-17. [Appendices](docs/17-appendices.md)
+2. [Users and workflows](docs/02-users-and-workflows.md)
+3. [Functional requirements](docs/03-functional-requirements.md)
+4. [UX and UI](docs/04-ux-and-ui.md)
+5. [Data model](docs/05-data-model.md)
+6. [System design](docs/06-system-design.md)
+7. [Security, privacy and compliance](docs/07-security-privacy-compliance.md)
+8. [Testing and acceptance](docs/08-testing-and-acceptance.md)
+9. [Launch and operations](docs/09-launch-and-operations.md)
 
 ## What it does
 
