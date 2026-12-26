@@ -1,0 +1,62 @@
+erDiagram
+    MEMBER ||--o{ METRIC : "owns"
+    MEMBER ||--o{ KEY_RESULT : "owns"
+    OBJECTIVE ||--o{ KEY_RESULT : "contains"
+    MEMBER ||--o{ ISSUE : "owns"
+    MEMBER ||--o{ TODO : "owns"
+    MEMBER {
+        string id PK
+        string name
+        string role
+        string colour
+    }
+    METRIC {
+        string id PK
+        string name
+        string category
+        string owner_id FK
+        string unit
+        number target
+        string direction
+        number_array values
+    }
+    OBJECTIVE {
+        string id PK
+        string title
+        string quarter
+    }
+    KEY_RESULT {
+        string id PK
+        string objective_id FK
+        string title
+        string owner_id FK
+        date due
+        string unit
+        number start_value
+        number target_value
+        number current_value
+        number_array confidence
+    }
+    ISSUE {
+        string id PK
+        string title
+        string owner_id FK
+        string priority
+        string status
+        string source
+        date created_at
+    }
+    TODO {
+        string id PK
+        string title
+        string owner_id FK
+        date due
+        boolean done
+        string source
+    }
+    MEETING_RECORD {
+        string id PK
+        date date
+        number rating
+        string notes
+    }
