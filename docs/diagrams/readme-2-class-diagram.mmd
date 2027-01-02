@@ -1,0 +1,49 @@
+classDiagram
+    class AppState {
+        +Member[] members
+        +Metric[] metrics
+        +Objective[] objectives
+        +KeyResult[] keyResults
+        +Issue[] issues
+        +Todo[] todos
+        +MeetingRecord[] meetings
+    }
+    class Member { +string id +string name +string role }
+    class Metric {
+        +string ownerId
+        +number target
+        +Direction direction
+        +number[] values
+    }
+    class KeyResult {
+        +string objectiveId
+        +string ownerId
+        +number[] confidence
+    }
+    class Issue { +string ownerId +string source +status }
+    class Todo { +string ownerId +string due +boolean done }
+    class Logic {
+        +ragStatus(metric, value) Rag
+        +confidenceStatus(score) KrStatus
+        +krProgress(kr) number
+        +needsAttention(state, today) AttentionItem[]
+        +escalateKeyResult(state, kr, today) Issue
+        +todoFromIssue(issue, title, owner, due) Todo
+        +meetingReadiness(state) Readiness
+    }
+    class Store {
+        +AppState state
+        +update(fn)
+        +resetDemo()
+        +exportState() string
+        +importState(json) string
+    }
+    AppState "1" o-- "*" Member
+    AppState "1" o-- "*" Metric
+    AppState "1" o-- "*" KeyResult
+    AppState "1" o-- "*" Issue
+    AppState "1" o-- "*" Todo
+    Member "1" --> "*" Metric : owns
+    Member "1" --> "*" KeyResult : owns
+    Store --> AppState : holds and persists
+    Logic --> AppState : derives, never mutates

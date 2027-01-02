@@ -1,0 +1,24 @@
+flowchart TB
+    subgraph Browser["Browser (Implemented)"]
+        UI["Views: Overview, Scorecard, OKR, Meeting, Team"]
+        Store["State store (React context)"]
+        Logic["Pure logic: RAG, confidence, escalation, readiness"]
+        Seed["Deterministic demo seed"]
+        LS[("localStorage")]
+        UI -->|read state, dispatch updates| Store
+        Store -->|derive status| Logic
+        Store -->|persist JSON, synchronous| LS
+        Seed -->|first load, reset| Store
+    end
+    subgraph Hosting["Static hosting (Implemented)"]
+        Pages["Cloudflare Pages"]
+    end
+    Pages -->|HTTPS static files| UI
+    subgraph Customer["Customer deployment design (not built)"]
+        API["API service"]
+        DB[("PostgreSQL, tenant isolated")]
+        Jobs["Snapshot and reminder jobs"]
+        API --> DB
+        Jobs --> DB
+    end
+    UI -.->|future: HTTPS API| API

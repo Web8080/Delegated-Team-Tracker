@@ -79,6 +79,11 @@ First bottleneck is single-browser storage; the customer deployment design
 
 ### High-Level Design
 
+![Delegated Team Tracker architecture diagram](docs/diagrams/readme-1-architecture.png)
+
+<details>
+<summary>Diagram source</summary>
+
 ```mermaid
 flowchart TB
     subgraph Browser["Browser (Implemented)"]
@@ -106,7 +111,14 @@ flowchart TB
     UI -.->|future: HTTPS API| API
 ```
 
+</details>
+
 ### Low-Level Design
+
+![Delegated Team Tracker class diagram diagram](docs/diagrams/readme-2-class-diagram.png)
+
+<details>
+<summary>Diagram source</summary>
 
 ```mermaid
 classDiagram
@@ -160,6 +172,8 @@ classDiagram
     Logic --> AppState : derives, never mutates
 ```
 
+</details>
+
 Patterns actually used: unidirectional data flow (views dispatch updates to
 one store), pure functions for all business rules, deterministic seed data,
 provenance strings (`okr:<id>`, `issue:<id>`) for escalation dedupe.
@@ -193,6 +207,11 @@ Generated from the schema in `src/types.ts` by
 `scripts/generate-diagrams.mjs`. DBML source:
 [docs/data-model.dbml](docs/data-model.dbml), paste into
 [dbdiagram.io](https://dbdiagram.io) to explore interactively.
+
+![Delegated Team Tracker data model diagram](docs/diagrams/readme-3-data-model.png)
+
+<details>
+<summary>Diagram source</summary>
 
 ```mermaid
 erDiagram
@@ -257,6 +276,8 @@ erDiagram
         number rating
         string notes
     }```
+
+</details>
 
 ## Testing
 
